@@ -1,0 +1,116 @@
+{
+  "periodo": "Enero a junio 2026",
+  "fuente": "Datos publicados en los dashboards de referencia 2026-1 (recalculados con la misma fórmula)",
+  "asistencia": {
+    "total": 2144,
+    "por_fuente": {
+      "Capacitaciones, Talleres y Cursos Virtuales": 534,
+      "Curso Piloso": 1205,
+      "CRAI en Movimiento": 405
+    },
+    "por_tipo_usuario": {
+      "Estudiantes de Especializaciones": 37,
+      "Estudiantes Otros Semestres": 630,
+      "Egresados": 16,
+      "Administrativos": 40,
+      "Estudiantes de Maestría": 52,
+      "Estudiantes Primer Semestre": 1289,
+      "Invitados/PIB": 53,
+      "Profesores": 26,
+      "Estudiantes de Doctorado": 1
+    },
+    "por_actividad": {
+      "Capacitación EMIS": 128,
+      "Formación Nivel B - Bases de Datos": 96,
+      "Capacitación LegisComex": 59,
+      "Capacitación de Euromonitor": 180,
+      "Formación Nivel DHI - Norma APA + Gestores Bibliográficos": 71,
+      "Piloso Nivel A+B - Acceder y Evaluar Información": 651,
+      "Piloso Nivel DHI - Usando la Información": 554,
+      "Catálogo en línea": 116,
+      "Autopréstamo - Autodevolución": 101,
+      "Libros electrónicos": 7,
+      "Bases de datos": 30,
+      "Reserva de espacios - Libcal": 7,
+      "Curso Virtual Piloso": 63,
+      "Repositorio Educativo Digital": 3,
+      "Servicios Culturales": 2,
+      "Información Institucional": 45,
+      "Contenidos digitales": 2,
+      "Solicitud de Paz y salvos": 7,
+      "Servicios RIAA": 7,
+      "Referenciación": 1,
+      "Guías y Tutoriales CRAI": 2,
+      "Normas técnicas": 5,
+      "Curso Dr. Tesis": 6,
+      "Bibliografías": 1
+    },
+    "actividades_distintas": 24,
+    "por_mes": {
+      "Febrero": 789,
+      "Marzo": 838,
+      "Abril": 277,
+      "Mayo": 115,
+      "Enero": 100,
+      "Junio": 25
+    }
+  },
+  "encuesta": {
+    "respuestas": 971,
+    "por_item": {
+      "material": {
+        "n": 971,
+        "Excelente": 709,
+        "Bueno": 250,
+        "Regular": 11,
+        "Deficiente": 1
+      },
+      "contenido": {
+        "n": 971,
+        "Excelente": 668,
+        "Bueno": 296,
+        "Regular": 7,
+        "Deficiente": 0
+      },
+      "capacitador": {
+        "n": 971,
+        "Excelente": 738,
+        "Bueno": 222,
+        "Regular": 11,
+        "Deficiente": 0
+      },
+      "atencion": {
+        "n": 971,
+        "Excelente": 690,
+        "Bueno": 262,
+        "Regular": 19,
+        "Deficiente": 0
+      },
+      "digitales": {
+        "n": 971,
+        "Excelente": 720,
+        "Bueno": 234,
+        "Regular": 16,
+        "Deficiente": 1
+      },
+      "espacios": {
+        "n": 971,
+        "Excelente": 687,
+        "Bueno": 264,
+        "Regular": 17,
+        "Deficiente": 3
+      }
+    },
+    "satisfaccion_global": 98.52,
+    "excelente": 72.3,
+    "impacto_positivo": 99.07,
+    "resultado": {
+      "Le resultó útil": 358,
+      "Aprendió algo nuevo": 543,
+      "Aprendió y se divirtió": 61,
+      "No le gustó": 5,
+      "Nada interesante": 4
+    }
+  },
+  "nota": "En 2026-1 no se publicó el documento del asistente; por eso no hay conteo comparable de usuarios únicos."
+}

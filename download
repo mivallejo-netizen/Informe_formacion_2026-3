@@ -1,0 +1,6 @@
+# No subir datos fuente con información personal
+*.xlsx
+*.xls
+*.csv
+entrada/
+__pycache__/

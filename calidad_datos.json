@@ -1,0 +1,216 @@
+{
+  "transformaciones": [
+    "Curso Herramientas: 156 respuestas brutas de la encuesta de entrada (inicio del curso) se suman como oferta de formación propia; no se incluyen en la conciliación con la relación oficial.",
+    "Asistencia: 1981 registros brutos → 1915 asistencias válidas tras excluir fechas fuera de periodo y duplicados.",
+    "Cuadro de control Piloso: 635 estudiantes únicos del periodo 2026-3.",
+    "Plantilla de solicitudes: 85 sesiones. Asistencias asignadas a una sesión: 1250 el mismo día y 27 como registro tardío (hasta 3 días); 58 de 1335 (4.3 %) sin sesión correspondiente en la plantilla.",
+    "Encuesta Formación: 1069 respuestas → 981 válidas; 835 (85.1 %) se vinculan con un registro de asistencia por documento + actividad.",
+    "Encuesta de evaluación Piloso: 577 respuestas válidas (anónima, sin documento: no se puede vincular con la asistencia).",
+    "Herramientas: 44 encuestas LegisComex, 50 Euromonitor y 153 encuestas de entrada «Cuéntanos sobre ti».",
+    "Herramientas: certificados del periodo LegisComex 64 y Euromonitor 62 (personas únicas); 53 con ambas; 73 de 73 certificados coinciden por documento con la encuesta de entrada.",
+    "Comentarios: 3881 campos abiertos → 2787 comentarios sustantivos clasificados."
+  ],
+  "problemas": [
+    {
+      "fuente": "Asistencia",
+      "problema": "Registros con fecha fuera de julio-diciembre 2026",
+      "registros": 3,
+      "accion": "Excluidos"
+    },
+    {
+      "fuente": "Capacitaciones, Talleres y Cursos Virtuales",
+      "problema": "Registro duplicado: mismo documento, misma actividad y mismo día",
+      "registros": 3,
+      "accion": "Se conserva el primer registro"
+    },
+    {
+      "fuente": "Curso Piloso",
+      "problema": "Registro duplicado: mismo documento y mismo nivel del curso",
+      "registros": 51,
+      "accion": "Se conserva el primer registro"
+    },
+    {
+      "fuente": "CRAI en Movimiento",
+      "problema": "Registro duplicado: mismo documento, misma actividad y mismo día",
+      "registros": 9,
+      "accion": "Se conserva el primer registro"
+    },
+    {
+      "fuente": "Capacitaciones, Talleres y Cursos Virtuales",
+      "problema": "Documento vacío o no válido (p. ej. 11111111)",
+      "registros": 1,
+      "accion": "Se cuenta como asistencia, pero no entra en el conteo de usuarios únicos"
+    },
+    {
+      "fuente": "Curso Piloso",
+      "problema": "Documento vacío o no válido (p. ej. 11111111)",
+      "registros": 1,
+      "accion": "Se cuenta como asistencia, pero no entra en el conteo de usuarios únicos"
+    },
+    {
+      "fuente": "CRAI en Movimiento",
+      "problema": "Documento vacío o no válido (p. ej. 11111111)",
+      "registros": 6,
+      "accion": "Se cuenta como asistencia, pero no entra en el conteo de usuarios únicos"
+    },
+    {
+      "fuente": "Capacitaciones, Talleres y Cursos Virtuales",
+      "problema": "Estudiante sin programa académico registrado",
+      "registros": 16,
+      "accion": "Se agrupa como 'Sin dato' en los gráficos por programa"
+    },
+    {
+      "fuente": "Cuadro control Piloso",
+      "problema": "Columnas «Participó» y «Realizó actividades» diligenciadas solo para una parte de los estudiantes (362), menos que los certificados",
+      "registros": 273,
+      "accion": "No se usan en el embudo; se usan las fechas de asistencia y la columna de certificado"
+    },
+    {
+      "fuente": "Cuadro control Piloso",
+      "problema": "Estudiantes de otro periodo en la hoja COYE",
+      "registros": 1,
+      "accion": "Excluidos"
+    },
+    {
+      "fuente": "Plantilla de solicitudes",
+      "problema": "Fecha con mes que no corresponde a la sección del mes (p. ej. «01 de agosto» bajo SEPTIEMBRE)",
+      "registros": 1,
+      "accion": "Se corrige al mes de la sección cuando el día de la semana coincide"
+    },
+    {
+      "fuente": "Plantilla de solicitudes",
+      "problema": "Número consecutivo repetido (61 y 62 aparecen dos veces)",
+      "registros": 2,
+      "accion": "Se conservan ambas filas: son sesiones distintas (otra fecha y otro grupo)"
+    },
+    {
+      "fuente": "Plantilla de solicitudes",
+      "problema": "Columna «Asistentes» con valores estimados (20 o 25)",
+      "registros": 85,
+      "accion": "No se usa, por indicación del CRAI; los asistentes se reconstruyen desde los formularios de asistencia"
+    },
+    {
+      "fuente": "Plantilla de solicitudes",
+      "problema": "Asistencias sin sesión en la plantilla en esa fecha (ni en los 3 días previos). Principales: Capacitación de Euromonitor · Alexander Cabal Acosta (21); Formación Nivel B - Bases de Datos · Diego Armando Rosero (16); Taller Artefactos con Claude AI · Diego Mauricio Peláez Galvis (12); Formación Nivel A - Servicios y Recursos CRAI · Diego Armando Rosero (5); Formación Nivel B - Bases de Datos · Diego Mauricio Peláez Galvis (2); Taller Power Skills · Hugo Alberto Gallo (2)",
+      "registros": 58,
+      "accion": "Se conservan en la asistencia; no suman a ninguna sesión"
+    },
+    {
+      "fuente": "Encuesta Formación de Usuarios",
+      "problema": "Respuesta duplicada: mismo documento y misma capacitación",
+      "registros": 88,
+      "accion": "Se conserva la primera respuesta"
+    },
+    {
+      "fuente": "Encuesta de entrada Herramientas",
+      "problema": "Respuestas fuera de julio–diciembre (pruebas del equipo en febrero)",
+      "registros": 3,
+      "accion": "Excluidas"
+    },
+    {
+      "fuente": "Certificados LegisComex",
+      "problema": "Certificados emitidos fuera de julio–diciembre (pruebas del equipo en febrero)",
+      "registros": 2,
+      "accion": "Excluidos"
+    },
+    {
+      "fuente": "Certificados Euromonitor",
+      "problema": "Certificados emitidos fuera de julio–diciembre (pruebas del equipo en febrero)",
+      "registros": 1,
+      "accion": "Excluidos"
+    }
+  ],
+  "sin_homologar": {
+    "programa": {
+      "CRAI": 3,
+      "Facultad de Ciencias Económicas y Empresariales - Unidad Académica Gestión Comercial Global": 2,
+      "Vicerrectoría de Investigaciones, Innovación y Emprendimiento": 2,
+      "Servicios a la Comunidad": 2,
+      "Vicerrectoria academica": 2,
+      "Comuniación social, humanidades y artes": 2,
+      "Mercadeo": 2,
+      "Ciencias Jurídicas y Empresariales y a Arquitectura y Diseño": 2,
+      "Todos los programas académcos": 1,
+      "Especialización y Maestría en Seguridad y Salud en el Trabajo": 1,
+      "Programadas por el CRAI - Todos los programas académicos": 58,
+      "Administración de Empresas Dual": 1,
+      "Ciencias Militares Aeronáuticas": 2,
+      "Administración Aeronáutica": 1,
+      "Comunicación Social y Periodismo": 2
+    }
+  },
+  "fuentes": [
+    {
+      "clave": "asist_capacitaciones",
+      "archivo": "Asistencia_a_Capacitaciones__talleres_y_cursos_virtuales_CRAIJulio-Diciembre_2026.xlsx",
+      "registros_brutos": 356,
+      "registros_validos": 353
+    },
+    {
+      "clave": "asist_piloso",
+      "archivo": "Asistencia_Curso_PILOSO_CRAI-_Julio-Diciembre_2026.xlsx",
+      "registros_brutos": 1033,
+      "registros_validos": 982
+    },
+    {
+      "clave": "asist_movimiento",
+      "archivo": "CRAI_en_Movimiento_julio_-_diciembre_2026.xlsx",
+      "registros_brutos": 436,
+      "registros_validos": 427
+    },
+    {
+      "clave": "control_piloso",
+      "archivo": "Cuadro_control_del_Curso_Piloso_-_agosto_-_diciembre_2026.xlsx",
+      "registros_brutos": 637,
+      "registros_validos": 635
+    },
+    {
+      "clave": "plantilla_solicitudes",
+      "archivo": "PLANTILLA_DE_CONTROL_-_FORMACION_DE_ESTUDIANTES_JULIO-DICIEMBRE_2026.xlsx",
+      "registros_brutos": 85,
+      "registros_validos": 85
+    },
+    {
+      "clave": "enc_formacion",
+      "archivo": "2_Encuesta_Curso_de_Formaci_n_de_Usuarios_julio_a_diciembre_de_2026.xlsx",
+      "registros_brutos": 1069,
+      "registros_validos": 981
+    },
+    {
+      "clave": "enc_piloso",
+      "archivo": "3_Encuesta__de_evaluaci_n_Curso_Piloso_julio-diciembre_2026.xlsx",
+      "registros_brutos": 577,
+      "registros_validos": 577
+    },
+    {
+      "clave": "enc_legiscomex",
+      "archivo": "5_Encuesta_Curso_deHerramientas_para_estudios_de_mercados_y_exporta_-_Legiscomex_julio-diciembre_2026.xlsx",
+      "registros_brutos": 44,
+      "registros_validos": 44
+    },
+    {
+      "clave": "enc_euromonitor",
+      "archivo": "6_Encuesta_Curso_deHerramientas_para_estudios_de_mercados_y_exporta_-_Euromonitor_julio-diciembre_2026.xlsx",
+      "registros_brutos": 50,
+      "registros_validos": 50
+    },
+    {
+      "clave": "enc_entrada_herr",
+      "archivo": "4_Cuentanos_sobre_ti_Curso_Herramientas_julio-diciembre_2026.xlsx",
+      "registros_brutos": 156,
+      "registros_validos": 153
+    },
+    {
+      "clave": "cert_legiscomex",
+      "archivo": "Certificado_de_LegisComex.xlsx",
+      "registros_brutos": 66,
+      "registros_validos": 64
+    },
+    {
+      "clave": "cert_euromonitor",
+      "archivo": "Certificados_de_Euromonitor.xlsx",
+      "registros_brutos": 63,
+      "registros_validos": 62
+    }
+  ]
+}

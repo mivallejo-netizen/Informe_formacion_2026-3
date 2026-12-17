@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistencia y Encuesta de Formación de Usuarios – Julio a Diciembre 2026 | CRAI – UAO</title>
+  <meta name="claude:search" content="Dashboard institucional interactivo del CRAI de la Universidad Autónoma de Occidente que integra la asistencia a capacitaciones y las encuestas de satisfacción de formación de usuarios del segundo semestre de 2026. Nueve pestañas con filtros, KPI, gráficos de barras, mapas de calor, treemaps, análisis cualitativo de comentarios, hallazgos y plan de acción. Informe ejecutivo tipo tablero de inteligencia de negocios.">
+  <meta name="description" content="Informe consolidado de asistencia y satisfacción de la formación de usuarios del CRAI de la Universidad Autónoma de Occidente, segundo semestre de 2026.">
+  <link rel="icon" href="assets/logo-crai-uao.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="brandbar" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="inner">
+      <div class="logo-tab"><img class="logo" src="assets/logo-crai-uao.png" alt="Universidad Autónoma de Occidente, UAO – CRAI, Centro de Recursos para el Aprendizaje y la Investigación"></div>
+      <div class="titles">
+        <div class="eyebrow">Informe institucional · Formación de usuarios</div>
+        <h1>Asistencia y Encuesta de Formación de Usuarios – Julio a Diciembre 2026</h1>
+        <div class="sub" id="header-sub">Asistencia, satisfacción, percepción y gestión de la oferta formativa del CRAI en un solo informe.</div>
+      </div>
+      <div class="header-meta" id="header-meta"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Secciones del informe">
+    <div class="inner" role="tablist" id="tablist"></div>
+  </nav>
+
+  <main id="main">
+    <noscript><div class="note warn">Este informe necesita JavaScript activado para mostrar los indicadores y gráficos.</div></noscript>
+    <section class="tab-panel" id="tab-resumen" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-asistencia" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-programas" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-encuestas" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-percepcion" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-oferta" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-voz" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-hallazgos" role="tabpanel"></section>
+    <section class="tab-panel" id="tab-metodologia" role="tabpanel"></section>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <span>CRAI · Centro de Recursos para el Aprendizaje y la Investigación · Universidad Autónoma de Occidente, UAO</span>
+      <span id="footer-gen"></span>
+    </div>
+  </footer>
+  <div class="tip" id="tip" role="tooltip"></div>
+
+  <!-- Librería de gráficos Chart.js 4.4.1 (la misma de los dashboards 2026-1), incluida localmente: funciona sin CDN -->
+  <script src="js/vendor/chart.umd.js"></script>
+  <!-- 1. Datos (generados por etl/build_data.py) -->
+  <script src="data/dashboard-data.js"></script>
+  <!-- 1b. Relación oficial del CRAI (cifras agregadas, transcritas del consolidado) -->
+  <script src="data/relacion-oficial.js"></script>
+  <!-- 2. Textos del análisis ejecutivo (editables cada semestre) -->
+  <script src="content/narrativa.js"></script>
+  <!-- 3. Cálculos -->
+  <script src="js/model.js"></script>
+  <!-- 4. Componentes visuales -->
+  <script src="js/components.js"></script>
+  <!-- 5. Pestañas -->
+  <script src="js/views/resumen.js"></script>
+  <script src="js/views/asistencia.js"></script>
+  <script src="js/views/programas.js"></script>
+  <script src="js/views/encuestas.js"></script>
+  <script src="js/views/percepcion.js"></script>
+  <script src="js/views/oferta.js"></script>
+  <script src="js/views/voz.js"></script>
+  <script src="js/views/hallazgos.js"></script>
+  <script src="js/views/metodologia.js"></script>
+  <!-- 6. Arranque y navegación -->
+  <script src="js/app.js"></script>
+</body>
+</html>
